@@ -6,30 +6,31 @@ import {
   BrainCircuit,
   Rocket,
   MapPin,
-  BookOpen,
+  Music,
   Trophy,
+  Users,
 } from "lucide-react";
 
 const highlights = [
   {
     icon: GraduationCap,
-    title: "Computer Science Undergraduate",
-    description: "Third-year student at the University of Ruhuna",
+    title: "Lifelong Learner",
+    description: "Always curious and eager to explore new ideas and opportunities.",
   },
   {
-    icon: Code2,
-    title: "Software Development",
-    description: "Building full-stack applications and REST APIs",
+    icon: Users,
+    title: "Teamwork",
+    description: "Value collaboration, meaningful connections, and supporting others.",
   },
   {
-    icon: BrainCircuit,
-    title: "AI & Machine Learning",
-    description: "Exploring CNNs, NLP, RAG and multi-agent systems",
+    icon: Music,
+    title: "Music & Creativity",
+    description: "Enjoy expressing myself through music and creative activities.",
   },
   {
-    icon: Rocket,
-    title: "Practical Project Experience",
-    description: "Applying technical knowledge to real-world problems",
+    icon: Trophy,
+    title: "Sports & Leadership",
+    description: "Passionate about sports, teamwork, and challenging myself to grow.",
   },
 ];
 
@@ -40,6 +41,7 @@ function About() {
       className="relative overflow-hidden px-6 py-28"
     >
       <div className="mx-auto max-w-7xl">
+
         {/* Section heading */}
         <motion.div
           initial={{ opacity: 0, y: 25 }}
@@ -60,7 +62,8 @@ function About() {
         </motion.div>
 
         <div className="grid items-center gap-14 md:grid-cols-2">
-          {/* Left: Introduction */}
+
+          {/* Left: Personal Introduction */}
           <motion.div
             initial={{ opacity: 0, x: -35 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -68,41 +71,38 @@ function About() {
             transition={{ duration: 0.8 }}
           >
             <h3 className="text-3xl font-bold leading-snug text-white">
-              Passionate about building
-              <span className="text-purple-400"> technology</span>
-              {" "}that makes a difference.
+              A little about who I am
+              <span className="text-purple-400"> and what drives me.</span>
             </h3>
 
             <p className="mt-7 leading-8 text-gray-400">
-              I'm Pramitha Preethimal, a third-year Bachelor of
-              Computer Science undergraduate at the University of
-              Ruhuna, Sri Lanka. I enjoy developing software
-              applications and exploring how technology can solve
-              practical, real-world problems.
+              I'm a curious, enthusiastic, and open-minded individual
+              who enjoys exploring new ideas, learning from experiences,
+              and challenging myself to grow.
             </p>
 
             <p className="mt-5 leading-8 text-gray-400">
-              My technical interests include full-stack development,
-              Artificial Intelligence, Machine Learning, and
-              Retrieval-Augmented Generation (RAG). I have worked
-              with technologies such as C#, ASP.NET Core, React,
-              Java Spring Boot, and Python through academic and
-              personal projects.
+              I value creativity, teamwork, and meaningful connections
+              with people. Beyond technology, I enjoy expressing myself
+              through music, sports, and other creative activities.
+              These experiences help me develop new perspectives,
+              build confidence, and become a better version of myself.
             </p>
 
             <p className="mt-5 leading-8 text-gray-400">
-              I continuously develop my skills through practical
-              projects and professional training, with a particular
-              interest in building intelligent applications and
-              exploring AI agent technologies.
+              I believe in staying humble, being genuine, and making
+              the most of every opportunity that comes my way. I'm
+              always eager to learn, embrace new challenges, and
+              create a positive impact through what I do.
             </p>
 
+            {/* Location */}
             <div className="mt-7 flex items-center gap-3 text-gray-400">
               <MapPin size={20} className="text-purple-400" />
               <span>Matara, Sri Lanka</span>
             </div>
 
-            {/* Highlights */}
+            {/* Personal Highlights */}
             <div className="mt-10 grid gap-5 sm:grid-cols-2">
               {highlights.map((item, index) => {
                 const Icon = item.icon;
@@ -117,6 +117,7 @@ function About() {
                       duration: 0.5,
                       delay: index * 0.1,
                     }}
+                    whileHover={{ y: -5 }}
                     className="rounded-xl border border-white/10 bg-white/[0.03] p-5 transition hover:border-purple-400/40 hover:bg-purple-500/5"
                   >
                     <Icon
@@ -137,7 +138,7 @@ function About() {
             </div>
           </motion.div>
 
-          {/* Right: Profile card */}
+          {/* Right: Profile Card */}
           <motion.div
             initial={{ opacity: 0, x: 35 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -148,6 +149,8 @@ function About() {
             <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-purple-600/20 to-blue-600/20 blur-2xl" />
 
             <div className="relative rounded-3xl border border-white/10 bg-slate-900/70 p-8 shadow-2xl backdrop-blur-xl md:p-10">
+
+              {/* Profile Header */}
               <div className="mb-8 flex items-center gap-4">
                 <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-purple-500 to-blue-600">
                   <Code2 size={30} className="text-white" />
@@ -157,6 +160,7 @@ function About() {
                   <h3 className="text-xl font-bold text-white">
                     Pramitha Preethimal
                   </h3>
+
                   <p className="text-sm text-purple-400">
                     Software Developer & AI Enthusiast
                   </p>
@@ -164,13 +168,17 @@ function About() {
               </div>
 
               <div className="space-y-6">
+
+                {/* Education */}
                 <div>
                   <p className="text-sm text-gray-500">
                     EDUCATION
                   </p>
+
                   <p className="mt-2 font-semibold text-white">
                     Bachelor of Computer Science
                   </p>
+
                   <p className="mt-1 text-sm text-gray-400">
                     University of Ruhuna · Third Year
                   </p>
@@ -178,19 +186,24 @@ function About() {
 
                 <div className="h-px bg-white/10" />
 
+                {/* Professional Training */}
                 <div>
                   <p className="text-sm text-gray-500">
                     PROFESSIONAL TRAINING
                   </p>
+
                   <p className="mt-2 font-semibold text-white">
                     STEMLINK Professional Training Programme
                   </p>
+
                   <p className="mt-1 text-sm text-gray-400">
                     Software Development & AI Technologies
                   </p>
+
                   <p className="mt-3 font-semibold text-white">
                     American Corner Matara
                   </p>
+
                   <p className="mt-1 text-sm text-gray-400">
                     AI & Machine Learning Course · 2025
                   </p>
@@ -198,29 +211,31 @@ function About() {
 
                 <div className="h-px bg-white/10" />
 
+                {/* Personal Interests */}
                 <div>
                   <p className="text-sm text-gray-500">
-                    AREAS OF INTEREST
+                    BEYOND TECHNOLOGY
                   </p>
 
                   <div className="mt-3 flex flex-wrap gap-2">
                     {[
-                      "Full-Stack Development",
-                      "Machine Learning",
-                      "Deep Learning",
-                      "NLP",
-                      "RAG & LLMs",
-                      "AI Agents",
-                    ].map((skill) => (
+                      "Music",
+                      "Basketball",
+                      "Leadership",
+                      "Creativity",
+                      "Teamwork",
+                      "Continuous Learning",
+                    ].map((interest) => (
                       <span
-                        key={skill}
+                        key={interest}
                         className="rounded-full border border-purple-400/20 bg-purple-500/10 px-3 py-2 text-xs text-purple-300"
                       >
-                        {skill}
+                        {interest}
                       </span>
                     ))}
                   </div>
                 </div>
+
               </div>
             </div>
           </motion.div>
