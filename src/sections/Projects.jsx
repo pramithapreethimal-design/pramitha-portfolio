@@ -18,7 +18,7 @@ const projects = [
     icon: Code2,
     gradient: "from-purple-500 to-blue-500",
     technologies: ["C#", "ASP.NET Core", "React", "PostgreSQL"],
-    github: null,
+    github: "https://github.com/pramithapreethimal-design/SmartMall",
   },
   {
     title: "EleSafe",
