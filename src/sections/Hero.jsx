@@ -7,7 +7,7 @@ import {
   Mail,
 } from "lucide-react";
 
-import developerAvatar from "../assets/images/developer-avatar.png";
+import developerAvatar from "../assets/images/developer-avatar.jpeg";
 
 function Hero() {
   return (
