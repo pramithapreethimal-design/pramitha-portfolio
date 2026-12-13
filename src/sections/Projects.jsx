@@ -7,45 +7,53 @@ import {
   ShieldCheck,
   ChartLine,
   MessageSquare,
+  Sprout,
 } from "lucide-react";
 
 const projects = [
   {
+    title: "AgriVibe",
+    category: "AI / Full-Stack Development",
+    description:
+      "An AI-powered agricultural assistant built using a multi-agent architecture to support farmers with intelligent agricultural insights. Integrates satellite data through MCP, Pinecone-based RAG, and multilingual query processing in Sinhala, English, and Singlish. Supports historical document retrieval, farmer-specific memory, and cloud deployment.",
+    icon: Sprout,
+    gradient: "from-green-500 to-emerald-600",
+    technologies: [
+      "Python",
+      "FastAPI",
+      "LangChain",
+      "LangGraph",
+      "OpenAI",
+      "Pinecone",
+      "MCP",
+      "Docker",
+      "AWS EC2",
+      "Gradio",
+      "Langfuse",
+    ],
+    github: "https://github.com/pramithapreethimal-design/agrivibes",
+  },
+
+  {
     title: "SmartMall",
     category: "Full-Stack Development",
     description:
-      "An indoor mall navigation system designed to help customers discover stores and navigate through shopping malls using QR-based access and indoor mapping.",
+      "An intelligent indoor mall navigation system designed to help customers discover stores, explore mall facilities, and navigate shopping malls through QR-based access and interactive indoor mapping. Also integrates an AI-powered RAG chatbot and an ANPR-based Find My Car feature.",
     icon: Code2,
     gradient: "from-purple-500 to-blue-500",
-    technologies: ["C#", "ASP.NET Core", "React", "PostgreSQL"],
+    technologies: [
+      "C#",
+      "ASP.NET Core",
+      "React",
+      "PostgreSQL",
+      "Supabase",
+      "Pinecone",
+      "Python",
+      "FastAPI",
+      "ANPR",
+    ],
     github: "https://github.com/pramithapreethimal-design/SmartMall",
   },
-
-  
-{
-  title: "AgriVibe",
-  category: "AI / Full-Stack Development",
-  description:
-    "An AI-powered agricultural assistant designed to help farmers make informed farming decisions through a multi-agent architecture, satellite data integration, and Retrieval-Augmented Generation (RAG). Supports Sinhala, English, and Singlish, with intelligent document retrieval for current and historical agricultural information.",
-  icon: Sprout,
-  gradient: "from-green-500 to-emerald-600",
-  technologies: [
-    "Python",
-    "FastAPI",
-    "LangChain",
-    "LangGraph",
-    "OpenAI",
-    "Pinecone",
-    "MCP",
-    "Docker",
-    "AWS EC2",
-    "Gradio",
-    "Langfuse"
-  ],
-  github: "https://github.com/pramithapreethimal-design/agrivibes",
-},
-
-
 
   {
     title: "EleSafe",
@@ -64,6 +72,7 @@ const projects = [
     github:
       "https://github.com/pramithapreethimal-design/elesafe",
   },
+
   {
     title: "Ruhuna Hoops AI Predictor",
     category: "Machine Learning",
@@ -80,6 +89,7 @@ const projects = [
     github:
       "https://github.com/pramithapreethimal-design/ruhuna-hoops-ai",
   },
+
   {
     title: "Toxic Comment Detector",
     category: "Natural Language Processing",
@@ -96,14 +106,19 @@ const projects = [
     github:
       "https://github.com/pramithapreethimal-design/multilingual-toxic-filter",
   },
+
   {
     title: "Goviya",
     category: "Deep Learning & Agriculture",
     description:
-      "An AI-powered agriculture project using a Convolutional Neural Network to address an agriculture-related problem.",
+      "An AI-powered agriculture project using a Convolutional Neural Network (CNN) to address an agriculture-related problem.",
     icon: BrainCircuit,
     gradient: "from-green-500 to-lime-500",
-    technologies: ["Python", "Deep Learning", "CNN"],
+    technologies: [
+      "Python",
+      "Deep Learning",
+      "CNN",
+    ],
     github:
       "https://github.com/pramithapreethimal-design/GOVIYA",
   },
@@ -133,8 +148,8 @@ function Projects() {
           </h2>
 
           <p className="mx-auto mt-5 max-w-2xl leading-7 text-gray-400">
-            A selection of software development and AI projects
-            where I apply my knowledge to solve practical problems.
+            A selection of AI, machine learning, and software
+            engineering projects focused on solving real-world problems.
           </p>
 
           <div className="mx-auto mt-5 h-1 w-20 rounded-full bg-gradient-to-r from-purple-500 to-blue-500" />
