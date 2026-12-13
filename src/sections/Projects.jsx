@@ -20,6 +20,33 @@ const projects = [
     technologies: ["C#", "ASP.NET Core", "React", "PostgreSQL"],
     github: "https://github.com/pramithapreethimal-design/SmartMall",
   },
+
+  
+{
+  title: "AgriVibe",
+  category: "AI / Full-Stack Development",
+  description:
+    "An AI-powered agricultural assistant designed to help farmers make informed farming decisions through a multi-agent architecture, satellite data integration, and Retrieval-Augmented Generation (RAG). Supports Sinhala, English, and Singlish, with intelligent document retrieval for current and historical agricultural information.",
+  icon: Sprout,
+  gradient: "from-green-500 to-emerald-600",
+  technologies: [
+    "Python",
+    "FastAPI",
+    "LangChain",
+    "LangGraph",
+    "OpenAI",
+    "Pinecone",
+    "MCP",
+    "Docker",
+    "AWS EC2",
+    "Gradio",
+    "Langfuse"
+  ],
+  github: "https://github.com/pramithapreethimal-design/agrivibes",
+},
+
+
+
   {
     title: "EleSafe",
     category: "Machine Learning & Backend",
